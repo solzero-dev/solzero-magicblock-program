@@ -1,0 +1,16 @@
+[package]
+name = "constant_time_eq"
+version = "0.4.2"
+edition = "2021"
+authors = ["Vendor shim for Solana build"]
+description = "Compares two equal-sized byte strings in constant time (vendor shim, edition 2021)."
+license = "CC0-1.0 OR MIT-0 OR Apache-2.0"
+
+[features]
+default = ["std"]
+std = []
+count_instructions_test = []
+
+[lib]
+name = "constant_time_eq"
+path = "src/lib.rs"

@@ -1,0 +1,21 @@
+[workspace]
+members = ["programs/*"]
+resolver = "2"
+
+[workspace.dependencies]
+anchor-lang = "0.30.1"
+
+[patch.crates-io]
+constant_time_eq = { path = "vendor/constant_time_eq" }
+crypto-common = { path = "vendor/crypto_common" }
+
+[profile.release]
+overflow-checks = true
+lto = "fat"
+codegen-units = 1
+
+[profile.release.build-override]
+opt-level = 3
+incremental = false
+codegen-units = 1
+
