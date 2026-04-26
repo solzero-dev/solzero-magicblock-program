@@ -1,0 +1,10 @@
+pub const TICKET_STATUS_QUEUED: u8 = 1;
+pub const TICKET_STATUS_MATCHED: u8 = 2;
+pub const TICKET_STATUS_LEFT: u8 = 3;
+
+pub const QUEUED_MATCH_STATUS_PENDING: u8 = 0;
+pub const QUEUED_MATCH_STATUS_COMMITTED: u8 = 1;
+pub const QUEUED_MATCH_STATUS_CANCELED: u8 = 2;
+
+pub const SETTLE_ACTION_COMMIT: u8 = 1;
+pub const SETTLE_ACTION_CANCEL: u8 = 2;
